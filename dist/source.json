@@ -1,7 +1,7 @@
 {
-  "cn_ipv4_count": 3871,
-  "cn_routes_sha256": "d4cf34e957c48a69bdf26f501521920dca23b9d2ddf4d3436800a4da67a5fbd4",
-  "non_cn_ipv4_count": 9816,
+  "cn_ipv4_count": 3863,
+  "cn_routes_sha256": "4b383447fd6d3dcf9dc668efc95482cfc48a15ce3845c24bebc2428608a67430",
+  "non_cn_ipv4_count": 9765,
   "source": "misakaio/chnroutes2",
   "source_url": "https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt"
 }
